@@ -1,0 +1,38 @@
+ctf_prompts/
+├── 00_prefix_strict.md
+├── 01_general_controller.md
+├── web/
+│   ├── web_initial.md
+│   ├── web_source_audit.md
+│   ├── web_js_api.md
+│   ├── web_token.md
+│   └── web_logic.md
+├── reverse/
+│   ├── rev_initial.md
+│   ├── rev_pseudocode_to_python.md
+│   ├── rev_asm.md
+│   ├── rev_debug_plan.md
+│   └── rev_symbolic.md
+├── crypto/
+│   ├── crypto_initial.md
+│   ├── crypto_rsa.md
+│   ├── crypto_xor_encoding.md
+│   └── crypto_math_model.md
+├── pwn/
+│   ├── pwn_initial.md
+│   ├── pwn_crash.md
+│   ├── pwn_pwntools.md
+│   └── pwn_route_compare.md
+├── misc/
+│   ├── misc_file_triage.md
+│   ├── misc_pcap.md
+│   └── misc_stego.md
+├── osint/
+│   └── osint_initial.md
+└── utility/
+    ├── minimal_validation.md
+    ├── debug_error.md
+    ├── result_interpret.md
+    ├── compare_hypotheses.md
+    ├── automation.md
+    └── writeup_retro.md
